@@ -1,5 +1,3 @@
-# ROADMAP
-
 ## 1.8.0
 
 - Orientation automatique de la carte
