@@ -12,17 +12,19 @@ Néanmoins l'intégralité du code ainsi que des commits doivent être en Anglai
 
 ## Protocole de contribution
 
-Voici les quelques étapes à suivre pour contribuer à Vliller:
+Voici les quelques étapes à suivre pour contribuer à Vliller :
+
 1. Faites un [Fork](https://help.github.com/articles/fork-a-repo/) du repo sur votre compte Github
 2. Taper `git checkout develop` et `git pull`, vous devriez avoir un message `Already up-to-date` par rapport à VLiller
-2. Créer une branche avec un nom commençant par `feature-` pour les nouvelle fonctionnalités et `bugfix-` pour les corrections de bugs (eg. `git checkout -b feature-pull-to-refresh`)
+2. Créer une branche avec un nom commençant par `feature-` pour les nouvelle fonctionnalités et `bugfix-` pour les corrections de bugs (eg. `git checkout -b feature-pull-to-refresh`). Plus d'information : https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
 3. Implémentez votre idée
 4. Soumettez une _pull request_
 5. Attendez la _review_ de votre PR, si tout est satisfaisant elle sera mergée dans la prochaine release ! Si ce n'est pas (et c'est probable) une discussion sera ouverte afin d'échanger sur les correctifs nécessaires.
 
 ## Configuration de l'environnement
 
-Afin de pouvoir compiler le projet il vous faudra avant toute chose:
+Afin de pouvoir compiler le projet il vous faudra avant toute chose :
+
 1. Installer `npm` si ce n'est pas déjà fait
 2. Executer `npm install -g cordova ionic` pour installer `cordova` et `ionic`
 3. Executer `npm install && bower install` qui installera les différents modules du projet
