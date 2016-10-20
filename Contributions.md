@@ -26,7 +26,7 @@ Voici les quelques étapes à suivre pour contribuer à Vliller :
 Afin de pouvoir compiler le projet il vous faudra avant toute chose :
 
 1. Installer `npm` si ce n'est pas déjà fait
-2. Executer `npm install -g cordova ionic` pour installer `cordova` et `ionic`
+2. Executer `npm install -g cordova ionic` pour installer globalement `cordova` et `ionic`
 3. Executer `npm install && bower install` qui installera les différents modules du projet
 4. Executer `ionic state restore` qui installera les plugins et platforms cordova
 
