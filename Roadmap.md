@@ -1,5 +1,7 @@
 ## 1.9.0 - Oct/Nov 2016
 
+- Amélioration du side menu (swipe, bouton X, etc.)
+- Meilleurs gestion du statut du GPS (popup d'activation, auto-centrage sur Lille, etc.)
 - Amélioration du calcul de la station la plus proche (utilisation de Google Maps pour calcul d'itinéraire, si possible)
 
 ## 1.10.0 - Nov 2016
