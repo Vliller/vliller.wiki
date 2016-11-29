@@ -9,7 +9,7 @@
 - Fonctionnalité "pense bête" pour noter le numéro d'abonné et le code du cadenas
 - Support Windows 10
 
-## 2.x
+## 2.x - 2017
 
 - Moteur de recherche pour générer un itinéraire "station à station"
 - Implémenter un plugin Cordova pour s'affranchir du proxy (si possible)
