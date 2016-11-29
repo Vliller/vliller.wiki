@@ -2,7 +2,6 @@
 
 - Fonctionnalité "favoris"
 - Mise à jours du plugin "Cordova GoogleMaps" vers la v2
-- Amélioration du calcul de la station la plus proche (utilisation de Google Maps pour calcul d'itinéraire, si possible)
 
 ## 2.1 - Jan 2017
 
@@ -11,6 +10,7 @@
 
 ## 2.x - 2017
 
+- Amélioration du calcul de la station la plus proche (utilisation de Google Maps pour calcul d'itinéraire, si possible)
 - Moteur de recherche pour générer un itinéraire "station à station"
 - Implémenter un plugin Cordova pour s'affranchir du proxy (si possible)
 - Afficher le nombre de vélos/places disponibles directement sur les stations "proches"
