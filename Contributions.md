@@ -1,6 +1,6 @@
-# Contribuer à VLiller
+# Contribuer à Vliller
 
-Si vous êtes ici c'est que vous envisagez de contribuer à VLiller et nous en sommes ravis ! Avant toute chose, prenez le temps de jeter un oeil à la [roadmap](https://github.com/alexetmanon/vliller/wiki/Roadmap) afin d'avoir une idée des _features_ que nous avons pour ambition d'implémenter :)
+Si vous êtes ici c'est que vous envisagez de contribuer à Vliller et nous en sommes ravis ! Avant toute chose, prenez le temps de jeter un oeil à la [roadmap](https://github.com/alexetmanon/vliller/wiki/Roadmap) afin d'avoir une idée des _features_ que nous avons pour ambition d'implémenter :)
 
 Si votre idée ne figure pas dans cette roadmap, nous vous invitons à ouvrir une issue sur Github afin de discuter de cette dernière et de décider de son éventuelle développement !
 
@@ -15,7 +15,7 @@ Néanmoins l'intégralité du code ainsi que des commits doivent être en Anglai
 Voici les quelques étapes à suivre pour contribuer à Vliller :
 
 1. Faites un [Fork](https://help.github.com/articles/fork-a-repo/) du repo sur votre compte Github
-2. Taper `git checkout develop` et `git pull`, vous devriez avoir un message `Already up-to-date` par rapport à VLiller
+2. Taper `git checkout develop` et `git pull`, vous devriez avoir un message `Already up-to-date` par rapport à Vliller
 2. Créer une branche avec un nom commençant par `feature-` pour les nouvelle fonctionnalités et `bugfix-` pour les corrections de bugs (eg. `git checkout -b feature-pull-to-refresh`). Plus d'information : https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
 3. Implémentez votre idée
 4. Soumettez une _pull request_
@@ -27,8 +27,7 @@ Afin de pouvoir compiler le projet il vous faudra avant toute chose :
 
 1. Installer `npm` si ce n'est pas déjà fait
 2. Executer `npm install -g cordova ionic` pour installer globalement `cordova` et `ionic`
-3. Executer `npm install && bower install` qui installera les différents modules du projet
-4. Executer `ionic state restore` qui installera les plugins et platforms cordova
+3. Executer `npm install` qui installera les différents modules du projet
 
 ### Android
 
@@ -52,14 +51,14 @@ Pour compiler la version iOS de Vliller il vous faudra être sur un système mac
 
 Pour lancer l'application sur votre smartphone Android :
 ```
-gulp && ionic run android
+ionic cordova run android
 ```
 
 ### iOS
 
-Pour lancer l'application sur un emulateur iPhone :
+Pour lancer l'application sur un émulateur iPhone :
 ```
-gulp && ionic build ios && ionic emulate ios
+ionic cordova run ios --emulator
 ```
 
 Il est également possible d'effectuer uniquement la partie "build" et de lancer l'émulateur/le mobile directement depuis xcode.
