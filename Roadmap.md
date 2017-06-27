@@ -6,7 +6,6 @@
 ## 2.1 - Jan 2017
 
 - Fonctionnalité "pense bête" pour noter le numéro d'abonné et le code du cadenas
-- Support Windows 10
 
 ## 2.x - 2017
 
