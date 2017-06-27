@@ -1,12 +1,3 @@
-## 2.0 - Dec 2016
-
-- Fonctionnalité "favoris"
-- Mise à jours du plugin "Cordova GoogleMaps" vers la v2
-
-## 2.1 - Jan 2017
-
-- Fonctionnalité "pense bête" pour noter le numéro d'abonné et le code du cadenas
-
 ## 2.x - 2017
 
 - Amélioration du calcul de la station la plus proche (utilisation de Google Maps pour calcul d'itinéraire, si possible)
